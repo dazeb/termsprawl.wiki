@@ -1,0 +1,6 @@
+Agent Tool Protocol & In-Process Server
+Agent Tool Client, CLI & MCP Entry
+Agent Status Model & Hook Normalization
+Agent Launch, CLI Probing & Managed Accounts
+Agent Canvas State & Status Badges
+Release & Context Tooling Scripts
