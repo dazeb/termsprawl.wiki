@@ -160,6 +160,6 @@ To add a setting:
 
 The fields here back, among others: auto-update behavior, the first-run onboarding gate, theme selection, canvas wheel-zoom direction, terminal font/profile, the HTTP proxy, the agent browser-control surface and browser home URL, the A2A server and peer list, managed agent accounts, chat provider/model/keys/pricing, the relay client configuration, the Telegram bot, and announcement dismissal.
 
-Sources: [src/core/app-settings.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/app-settings.ts#L1-L241)
-Sources: [src/core/app-settings.test.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/app-settings.test.ts#L1-L120)
-Sources: [src/shared/ipc.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/shared/ipc.ts#L1-L186)
+Sources: [src/core/app-settings.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/app-settings.ts#L1-L241)
+Sources: [src/core/app-settings.test.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/app-settings.test.ts#L1-L120)
+Sources: [src/shared/ipc.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/shared/ipc.ts#L1-L186)

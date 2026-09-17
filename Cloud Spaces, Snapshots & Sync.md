@@ -161,6 +161,6 @@ Important edge cases:
 - Adjust backup polling cadence at `POLL_INTERVAL_MS` if the dashboard-triggered backup path needs a different responsiveness trade-off.
 
 Sources:
-- [src/core/cloud.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/cloud.ts#L1-L256)
-- [src/main/cloud.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/main/cloud.ts#L1-L243)
-- [src/core/space-snapshots.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/space-snapshots.ts#L1-L112)
+- [src/core/cloud.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/cloud.ts#L1-L256)
+- [src/main/cloud.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/main/cloud.ts#L1-L243)
+- [src/core/space-snapshots.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/space-snapshots.ts#L1-L112)

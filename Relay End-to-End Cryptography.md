@@ -116,9 +116,9 @@ Note the queue-eviction and `NOBODY-HOME` cases: E2E encryption guarantees the r
 - **Identity/fingerprint layer.** The primitives deliberately stop at producing and exchanging raw public keys; persisting an identity keypair, deriving a human-comparable fingerprint, and prompting the user are consumers of this module, not part of it.
 
 Sources:
-- [relay/src/crypto.mjs](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/relay/src/crypto.mjs#L1-L73)
-- [relay/src/crypto.test.mjs](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/relay/src/crypto.test.mjs#L1-L116)
-- [relay/src/hub.mjs](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/relay/src/hub.mjs#L1-L160)
-- [relay/src/hub.mjs](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/relay/src/hub.mjs#L160-L266)
-- [relay/README.md](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/relay/README.md#L1-L110)
-- [src/core/relay-client.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/relay-client.ts#L1-L50)
+- [relay/src/crypto.mjs](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/relay/src/crypto.mjs#L1-L73)
+- [relay/src/crypto.test.mjs](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/relay/src/crypto.test.mjs#L1-L116)
+- [relay/src/hub.mjs](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/relay/src/hub.mjs#L1-L160)
+- [relay/src/hub.mjs](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/relay/src/hub.mjs#L160-L266)
+- [relay/README.md](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/relay/README.md#L1-L110)
+- [src/core/relay-client.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/relay-client.ts#L1-L50)

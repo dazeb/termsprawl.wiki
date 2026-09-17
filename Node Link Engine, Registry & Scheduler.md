@@ -162,7 +162,7 @@ Key steps: dirty signals are keyed by *source node* and fan out to links inside 
 - **New dirty signal:** call `LinkService.markDirty(sourceId)` (or `notePtyActivity` for PTY-backed sources) rather than poking the scheduler directly.
 - **Scheduler tuning:** `LinkSchedulerOptions.gapMs` is injectable, so tests and future policies can shorten the debounce without touching the service.
 
-Sources: [src/core/links/engine.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/links/engine.ts#L1-L155)
-Sources: [src/core/links/registry.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/links/registry.ts#L1-L174)
-Sources: [src/core/links/service.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/links/service.ts#L1-L195)
-Sources: [src/core/links-scheduler.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/links-scheduler.ts#L1-L120)
+Sources: [src/core/links/engine.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/links/engine.ts#L1-L155)
+Sources: [src/core/links/registry.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/links/registry.ts#L1-L174)
+Sources: [src/core/links/service.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/links/service.ts#L1-L195)
+Sources: [src/core/links-scheduler.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/links-scheduler.ts#L1-L120)

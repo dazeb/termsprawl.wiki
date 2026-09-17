@@ -132,11 +132,11 @@ Because the shipped artifact and the TS source are the same implementation, the 
 - **Different peer semantics.** `peersOf` is the single resolution point; anything richer (directed links, link metadata) would change `LinkPair` and `parseLinkFile` first.
 
 Sources:
-- [src/core/transcript.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/transcript.ts#L1-L126)
-- [src/core/transcript-index.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/transcript-index.ts#L1-L51)
-- [src/core/context-discovery.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/context-discovery.ts#L1-L92)
-- [src/core/context-links.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/context-links.ts#L1-L119)
-- [src/core/context-cli.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/context-cli.ts#L1-L102)
-- [src/core/context-cli-entry.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/context-cli-entry.ts#L1-L15)
-- [scripts/build-context-cli.mjs](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/scripts/build-context-cli.mjs#L1-L58)
-- [scripts/termsprawl-context.mjs](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/scripts/termsprawl-context.mjs#L1-L178)
+- [src/core/transcript.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/transcript.ts#L1-L126)
+- [src/core/transcript-index.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/transcript-index.ts#L1-L51)
+- [src/core/context-discovery.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/context-discovery.ts#L1-L92)
+- [src/core/context-links.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/context-links.ts#L1-L119)
+- [src/core/context-cli.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/context-cli.ts#L1-L102)
+- [src/core/context-cli-entry.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/context-cli-entry.ts#L1-L15)
+- [scripts/build-context-cli.mjs](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/scripts/build-context-cli.mjs#L1-L58)
+- [scripts/termsprawl-context.mjs](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/scripts/termsprawl-context.mjs#L1-L178)

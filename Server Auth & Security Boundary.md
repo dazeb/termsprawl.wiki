@@ -139,8 +139,8 @@ Any change to the auth surface should extend this suite; `server-boundary.test.t
 - **Add RPC handlers**: keep the redaction (settings) and scoping (files/git/PTY) discipline, and mirror `security.test.ts` when the handler touches a new resource class.
 
 Sources:
-- [src/server/server-auth.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/server/server-auth.ts#L1-L70)
-- [src/server/server-boundary.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/server/server-boundary.ts#L1-L37)
-- [src/server/index.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/server/index.ts#L1-L259)
-- [src/server/index.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/server/index.ts#L261-L391)
-- [src/server/security.test.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/server/security.test.ts#L1-L120)
+- [src/server/server-auth.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/server/server-auth.ts#L1-L70)
+- [src/server/server-boundary.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/server/server-boundary.ts#L1-L37)
+- [src/server/index.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/server/index.ts#L1-L259)
+- [src/server/index.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/server/index.ts#L261-L391)
+- [src/server/security.test.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/server/security.test.ts#L1-L120)

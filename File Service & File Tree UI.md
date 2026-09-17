@@ -198,7 +198,7 @@ Likely extension points in this module pair:
 - Add tests in `file-service.test.ts` to lock down new classification, guard, or IO behavior.
 
 Sources:
-- [src/core/file-service.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/file-service.ts#L1-L157)
-- [src/core/file-service.test.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/file-service.test.ts#L1-L137)
-- [src/renderer/src/components/FileTree.tsx](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/renderer/src/components/FileTree.tsx#L1-L221)
-- [src/renderer/src/components/FileTree.tsx](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/renderer/src/components/FileTree.tsx#L250-L334)
+- [src/core/file-service.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/file-service.ts#L1-L157)
+- [src/core/file-service.test.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/file-service.test.ts#L1-L137)
+- [src/renderer/src/components/FileTree.tsx](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/renderer/src/components/FileTree.tsx#L1-L221)
+- [src/renderer/src/components/FileTree.tsx](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/renderer/src/components/FileTree.tsx#L250-L334)

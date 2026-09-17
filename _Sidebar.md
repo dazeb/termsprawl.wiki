@@ -30,8 +30,13 @@
 - [File Service & File Tree UI](File-Service-%26-File-Tree-UI)
 
 **Agent Runtime & Tooling**
+- [Agent Status Model & Hook Normalization](Agent-Status-Model-%26-Hook-Normalization)
 - [Hook Server & CLI Hook Installers](Hook-Server-%26-CLI-Hook-Installers)
+- [Agent Launch, CLI Probing & Managed Accounts](Agent-Launch%2C-CLI-Probing-%26-Managed-Accounts)
+- [Agent Tool Protocol & In-Process Server](Agent-Tool-Protocol-%26-In-Process-Server)
+- [Agent Tool Client, CLI & MCP Entry](Agent-Tool-Client%2C-CLI-%26-MCP-Entry)
 - [Transcripts, Context Discovery & Context CLI](Transcripts%2C-Context-Discovery-%26-Context-CLI)
+- [Agent Canvas State & Status Badges](Agent-Canvas-State-%26-Status-Badges)
 
 **Chat Nodes & Model Providers**
 - [Chat Runtime, Conversation & Cost](Chat-Runtime%2C-Conversation-%26-Cost)
@@ -75,3 +80,4 @@
 - [Capability Settings: MCP, Plugins, Skills, Subagents & Usage](Capability-Settings%3A-MCP%2C-Plugins%2C-Skills%2C-Subagents-%26-Usage)
 - [Hook & Slash Command Settings](Hook-%26-Slash-Command-Settings)
 - [Updates & Announcements](Updates-%26-Announcements)
+- [Release & Context Tooling Scripts](Release-%26-Context-Tooling-Scripts)

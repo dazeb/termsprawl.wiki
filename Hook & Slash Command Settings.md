@@ -140,4 +140,4 @@ There is no cache and no module-level mutable data, which is why the same functi
 - `detectSlashCommand`'s matching rules live in `src/core/chat/conversation.ts`; only the fact that a recognized name yields a truthy `.command` is evidenced here.
 - The consumer side — IPC/RPC channel names, list components, and whether either inventory is also persisted in the app settings store — is outside these two files; consult the Settings Panel & Capability Pages and the Preload Bridge & IPC Contract pages.
 
-Sources: [src/core/settings-hooks.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/settings-hooks.ts#L1-L14), [src/core/settings-commands.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/settings-commands.ts#L1-L7)
+Sources: [src/core/settings-hooks.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/settings-hooks.ts#L1-L14), [src/core/settings-commands.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/settings-commands.ts#L1-L7)

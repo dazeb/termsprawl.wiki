@@ -159,4 +159,4 @@ The index carries three optional arrays used to keep terminal teardown consisten
 
 This page is based on the provided excerpts of `src/core/workspace-store.ts` and `src/core/workspace-files.ts`. It does not cover the IPC channel table, the private `persistIndex`/`saveNodes` bodies, `stageProjectFileRemoval` implementation, `shared/node-links` parsing rules, SSH remote file operations, bundle export/import, or worktree registry. Where those are referenced, they are treated as boundaries of this module rather than described in detail.
 
-Sources: [src/core/workspace-store.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/workspace-store.ts#L1-L260), [src/core/workspace-files.ts](https://github.com/dazeb/termsprawl/blob/0d4393be54c6200beedd91bb636e5296c30472c5/src/core/workspace-files.ts#L1-L260)
+Sources: [src/core/workspace-store.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/workspace-store.ts#L1-L260), [src/core/workspace-files.ts](https://github.com/dazeb/termsprawl/blob/d97b8f05b6c61f73143b1797ee3374e14e992573/src/core/workspace-files.ts#L1-L260)
